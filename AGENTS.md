@@ -1,7 +1,7 @@
 # AGENTS.md — navigating this workspace
 
 Check the host's workspace instructions before editing. In Simmis, open the
-default Memory under `/memories/<id>/` for shared code. Paths below are
+Memory marked project under `/memories/<id>/` for shared code. Paths below are
 relative to that directory. Files outside Memory mounts are private scratch.
 Work in your assignment fork, test the change and submit it for review.
 Report the proposed path and test result. Only adoption changes the shared
