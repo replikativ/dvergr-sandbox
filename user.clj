@@ -1,4 +1,3 @@
-;; Auto-loaded workspace entry point. Code you write here (and under sources/)
-;; persists with the room and forks with it. See README.md for the sandbox
-;; capabilities and the intake/ library of data sources.
+;; Optional entry point. Activation follows host policy.
+;; Simmis stores this file as source until explicitly evaluated.
 (ns user)

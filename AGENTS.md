@@ -1,8 +1,16 @@
 # AGENTS.md — navigating this workspace
 
-You are working in a Clojure / babashka project that is **your** workspace. It's a
-real git repo: write code, `(require …)` it, run it, `git commit`. This file is your
-map; `README.md` is the capability reference.
+Check the host's workspace instructions before editing. In Simmis, open the
+Memory marked project under `/memories/<id>/` for shared code. Paths below are
+relative to that directory. Files outside Memory mounts are private scratch.
+Work in your assignment fork, test the change and submit it for review.
+Report the proposed path and test result. Only adoption changes the shared
+revision. Other assignments may still be working from an earlier revision.
+
+The host controls activation. Reading source, importing a project or adopting
+a proposal does not authorize running code. Use only the tools offered by
+the host. In a standalone Dvergr checkout with Git and namespace loading
+enabled, use the checkout root and its normal commit and require workflow.
 
 ## Layout
 
@@ -12,7 +20,7 @@ map; `README.md` is the capability reference.
   [`doc/INTAKES.md`](doc/INTAKES.md).
 - **`dvergr/mail/`** — read your room's attached mailbox (if one is attached).
 - **`sources/`** — a place for your own code.
-- **`user.clj`** — auto-loaded entry point.
+- **`user.clj`** — optional entry point. Simmis imports it as data.
 - **`README.md`** — the capability primitives + how to extend.
 
 ## The primitives are the REAL libraries
@@ -54,7 +62,7 @@ metadata, and each intake names the shapes it returns (e.g.
 `(malli.error/humanize (m/explain hn/Story x))`. Annotate your own fns the
 same way (or with `(m/=> f [:=> ...])`); helpers are in `dvergr.intake.schema`. Prefer keyword types (`:int`, `:string`); quote predicate schemas such as `'inst?` and `'ifn?`, whose sandbox versions malli does not recognize.
 
-## Getting more code
+## Getting more code when enabled by the host
 
 - **Source you'll read/edit** — `git clone` a repo into the workspace and require it
   (its `src/` goes on the load path).

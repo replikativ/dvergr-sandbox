@@ -1,8 +1,16 @@
 # Agent Workspace
 
-This is your project — a real git repository you own. Write code here with the
-file tools, `(require '[my.ns])` it like a normal Clojure REPL, run it, and
-`git commit` your work. It persists with the room and forks when the room forks.
+Check the host's workspace instructions before editing. In Simmis, open the
+Memory marked project under `/memories/<id>/` for shared code. Paths below are
+relative to that directory. Files outside Memory mounts are private scratch.
+Work in your assignment fork, test the change and submit it for review.
+Report the proposed path and test result. Only adoption changes the shared
+revision. Other assignments may still be working from an earlier revision.
+
+The host controls activation. Reading source, importing a project or adopting
+a proposal does not authorize running code. Use only the tools offered by
+the host. In a standalone Dvergr checkout with Git and namespace loading
+enabled, use the checkout root and its normal commit and require workflow.
 
 ## What's here
 
@@ -12,7 +20,7 @@ file tools, `(require '[my.ns])` it like a normal Clojure REPL, run it, and
   Browse `dvergr/intake/hn.clj` (the simplest), `dvergr/intake/arxiv.clj` (parses XML),
   `dvergr/intake/core.clj` (the shared `fetch-json`/`fetch-text` helpers).
 - **`sources/`** — a place for your own code.
-- **`user.clj`** — auto-loaded entry point.
+- **`user.clj`** — optional entry point. Simmis imports it as data.
 
 ## Sandbox capability primitives
 
